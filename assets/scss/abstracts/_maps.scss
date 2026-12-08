@@ -1,0 +1,10 @@
+// ---------------------------------------------------------------------------
+// Extend Bootstrap's maps here. Example: add a brand color so you get
+// .btn-accent, .text-accent, .bg-accent etc. for free.
+// ---------------------------------------------------------------------------
+
+$accent: #e07a2f;
+
+$theme-colors: map-merge($theme-colors, (
+  "accent": $accent,
+));

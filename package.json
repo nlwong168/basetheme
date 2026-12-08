@@ -1,0 +1,16 @@
+{
+  "name": "basetheme",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Reusable Bootstrap + Sass base theme for WordPress",
+  "scripts": {
+    "build:css": "sass assets/scss/main.scss assets/dist/main.css --style=compressed --source-map --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin,color-functions,if-function",
+    "build:js": "mkdir -p assets/dist && cp node_modules/bootstrap/dist/js/bootstrap.bundle.min.js node_modules/bootstrap/dist/js/bootstrap.bundle.min.js.map assets/dist/ && cp assets/js/main.js assets/dist/main.js",
+    "build": "npm run build:css && npm run build:js",
+    "watch": "npm run build:js && sass assets/scss/main.scss assets/dist/main.css --watch --source-map --load-path=node_modules --quiet-deps --silence-deprecation=import,global-builtin,color-functions,if-function"
+  },
+  "devDependencies": {
+    "bootstrap": "^5.3.9",
+    "sass": "^1.109.0"
+  }
+}
