@@ -53,9 +53,73 @@
 @import "bootstrap/scss/utilities/api";
 
 // 5. Your styles
-@import "base/typography";
-@import "base/wordpress";
 @import "layout/header";
 @import "layout/footer";
-@import "components/cards";
 @import "templates/themeTemplate.scss";
+
+// Global type tweaks beyond what the variables cover.
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+// ---------------------------------------------------------------------------
+// Classes WordPress outputs that Bootstrap doesn't know about.
+// ---------------------------------------------------------------------------
+
+.alignleft {
+  float: left;
+  margin: 0 $spacer $spacer 0;
+}
+.alignright {
+  float: right;
+  margin: 0 0 $spacer $spacer;
+}
+.aligncenter {
+  display: block;
+  margin-inline: auto;
+}
+
+.wp-caption-text,
+.wp-element-caption {
+  font-size: $small-font-size;
+  color: var(--bs-secondary-color);
+  margin-top: $spacer * 0.5;
+}
+
+.entry-content {
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+  > * + * {
+    margin-top: $spacer;
+  }
+}
+
+.custom-logo {
+  max-height: 48px;
+  width: auto;
+}
+
+.screen-reader-text {
+  @include visually-hidden-focusable();
+}
+
+// Post cards hover effect (template-parts/content-card.php).
+.card {
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease;
+}
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: $box-shadow;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card:hover {
+    transition: none;
+    transform: none;
+  }
+}

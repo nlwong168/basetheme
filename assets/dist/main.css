@@ -12242,6 +12242,58 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+.site-header .navbar-brand {
+  font-weight: 700;
+}
+
+.site-footer .nav-link {
+  padding-inline: 0.5rem;
+}
+
+.theme__subtext {
+  display: block;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+.theme__header {
+  display: block;
+  width: 100%;
+  color: #4a5563;
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-bottom: 1px solid #4a5563;
+}
+.theme__color--item {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+.theme__color--circle {
+  display: block;
+  background: #12355b;
+  flex-shrink: 0;
+  width: 75px;
+  height: 75px;
+  border-radius: 50px;
+  border: 1px solid lightgray;
+}
+.theme__color--text {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1c2430;
+  text-align: left;
+  margin-left: 1.5rem;
+  text-transform: lowercase;
+}
+.theme__color--hex {
+  font-style: italic;
+  text-transform: lowercase;
+  color: #6c757d;
+  margin-left: auto;
+}
+
 body {
   -webkit-font-smoothing: antialiased;
 }
@@ -12298,14 +12350,6 @@ body {
   overflow: hidden !important;
 }
 
-.site-header .navbar-brand {
-  font-weight: 700;
-}
-
-.site-footer .nav-link {
-  padding-inline: 0.5rem;
-}
-
 .card {
   transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
@@ -12316,53 +12360,11 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .card, .card:hover {
+  .card,
+  .card:hover {
     transition: none;
     transform: none;
   }
-}
-.theme__subtext {
-  display: block;
-  font-size: 0.75rem;
-  font-weight: 500;
-}
-.theme__header {
-  display: block;
-  width: 100%;
-  color: #4a5563;
-  font-size: 0.75rem;
-  font-weight: 700;
-  border-bottom: 1px solid #4a5563;
-}
-.theme__color--item {
-  display: flex;
-  justify-content: space-between;
-  gap: 2rem;
-  align-items: center;
-  margin: 1.5rem 0;
-}
-.theme__color--circle {
-  display: block;
-  background: #12355b;
-  flex-shrink: 0;
-  width: 75px;
-  height: 75px;
-  border-radius: 50px;
-  border: 1px solid lightgray;
-}
-.theme__color--text {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: #1c2430;
-  text-align: left;
-  margin-left: 1.5rem;
-  text-transform: lowercase;
-}
-.theme__color--hex {
-  font-style: italic;
-  text-transform: lowercase;
-  color: #6c757d;
-  margin-left: auto;
 }
 
 /*# sourceMappingURL=main.css.map */
