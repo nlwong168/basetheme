@@ -12242,6 +12242,36 @@ textarea.form-control-lg {
     display: none !important;
   }
 }
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+.entry-content img {
+  max-width: 100%;
+  height: auto;
+}
+
+.custom-logo {
+  max-height: 48px;
+  width: auto;
+}
+
+.card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card,
+  .card:hover {
+    transition: none;
+    transform: none;
+  }
+}
 .site-header .navbar-brand {
   font-weight: 700;
 }
@@ -12292,79 +12322,6 @@ textarea.form-control-lg {
   text-transform: lowercase;
   color: #6c757d;
   margin-left: auto;
-}
-
-body {
-  -webkit-font-smoothing: antialiased;
-}
-
-.alignleft {
-  float: left;
-  margin: 0 1rem 1rem 0;
-}
-
-.alignright {
-  float: right;
-  margin: 0 0 1rem 1rem;
-}
-
-.aligncenter {
-  display: block;
-  margin-inline: auto;
-}
-
-.wp-caption-text,
-.wp-element-caption {
-  font-size: 0.875em;
-  color: var(--bs-secondary-color);
-  margin-top: 0.5rem;
-}
-
-.entry-content img {
-  max-width: 100%;
-  height: auto;
-}
-.entry-content > * + * {
-  margin-top: 1rem;
-}
-
-.custom-logo {
-  max-height: 48px;
-  width: auto;
-}
-
-.screen-reader-text:not(:focus):not(:focus-within) {
-  width: 1px !important;
-  height: 1px !important;
-  padding: 0 !important;
-  margin: -1px !important;
-  overflow: hidden !important;
-  clip: rect(0, 0, 0, 0) !important;
-  white-space: nowrap !important;
-  border: 0 !important;
-}
-.screen-reader-text:not(:focus):not(:focus-within):not(caption) {
-  position: absolute !important;
-}
-.screen-reader-text:not(:focus):not(:focus-within) * {
-  overflow: hidden !important;
-}
-
-.card {
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
-}
-
-.card:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .card,
-  .card:hover {
-    transition: none;
-    transform: none;
-  }
 }
 
 /*# sourceMappingURL=main.css.map */
