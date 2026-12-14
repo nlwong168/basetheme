@@ -1,0 +1,47 @@
+.theme {
+  &__subtext {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 500;
+  }
+  &__header {
+    display: block;
+    width: 100%;
+    color: $muted;
+    font-size: 0.75rem;
+    font-weight: 700;
+    border-bottom: 1px solid $muted;
+  }
+  &__color {
+    &--item {
+      display: flex;
+      justify-content: space-between;
+      gap: 2rem;
+      align-items: center;
+      margin: 1.5rem 0;
+    }
+    &--circle {
+      display: block;
+      background: $primary;
+      flex-shrink: 0;
+      width: 75px;
+      height: 75px;
+      border-radius: 50px;
+      border: 1px solid lightgray;
+    }
+    &--text {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: $text;
+      text-align: left;
+      margin-left: 1.5rem;
+      text-transform: lowercase;
+    }
+    &--hex {
+      font-style: italic;
+      text-transform: lowercase;
+      color: $secondary;
+      margin-left: auto;
+    }
+  }
+}

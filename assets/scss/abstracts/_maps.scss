@@ -4,7 +4,16 @@
 // ---------------------------------------------------------------------------
 
 $accent: #e07a2f;
+$surface: #f2f5f8;
+$text: #1c2430;
+$muted: #4a5563;
 
-$theme-colors: map-merge($theme-colors, (
-  "accent": $accent,
-));
+$theme-colors: map-merge(
+  $theme-colors,
+  (
+    "accent": $accent,
+    "surface": $surface,
+    "text": $text,
+    "muted": $muted,
+  )
+);
