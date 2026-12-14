@@ -1,0 +1,18 @@
+// Turns every theme in $themes into a [data-theme="name"] block of CSS variables.
+@each $theme-name, $colors in $themes {
+  [data-theme="#{$theme-name}"] {
+    // One variable per colour, plus an -rgb version for Bootstrap's utilities
+    @each $name, $value in $colors {
+      --bs-#{$name}: #{$value};
+      --bs-#{$name}-rgb: #{to-rgb($value)};
+    }
+
+    // Bootstrap's page background, text and link colours
+    --bs-body-bg: #{map-get($colors, "bg")};
+    --bs-body-bg-rgb: #{to-rgb(map-get($colors, "bg"))};
+    --bs-body-color: #{map-get($colors, "text")};
+    --bs-body-color-rgb: #{to-rgb(map-get($colors, "text"))};
+    --bs-link-color: #{map-get($colors, "primary")};
+    --bs-link-color-rgb: #{to-rgb(map-get($colors, "primary"))};
+  }
+}

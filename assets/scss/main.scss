@@ -10,6 +10,7 @@
 @import "settings/variables";
 
 // 3. Bootstrap variables, maps, mixins, utilities
+@import "settings/theme-switcher";
 @import "bootstrap/scss/variables";
 @import "bootstrap/scss/variables-dark";
 @import "settings/maps";

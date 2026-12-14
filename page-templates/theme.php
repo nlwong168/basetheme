@@ -4,7 +4,7 @@
 get_header();
 ?>
 
-<section class="theme-page">
+<section class="theme-page" data-theme="listing">
     <div class="container">
         <div class="row">
             <div class="col-12">

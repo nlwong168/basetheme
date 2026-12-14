@@ -1,20 +1,44 @@
 // ---------------------------------------------------------------------------
-// YOUR DESIGN TOKENS
-// Anything set here overrides Bootstrap's defaults, because Bootstrap marks
-// its own variables with !default. Full list of what you can override:
-// node_modules/bootstrap/scss/_variables.scss
+// ALL THEMES. Add a new theme by adding a new block.
+// Every theme needs the same keys.
 // ---------------------------------------------------------------------------
+$themes: (
+  "main": (
+    "primary": #12355b,
+    "secondary": #6c757d,
+    "accent": #b5843a,
+    "dark": #1b1f24,
+    "bg": #fff,
+    "surface": #f2f5f8,
+    "text": #1c2430,
+    "muted": #4a5563,
+  ),
+  "listing": (
+    "primary": #2f5d50,
+    "secondary": #7a8b84,
+    "accent": #d08c60,
+    "dark": #1f2a26,
+    "bg": #fffdf9,
+    "surface": #f6f3ee,
+    "text": #22302b,
+    "muted": #5c6b65,
+  ),
+);
 
-// Main Theme Variables
-// ** Colors **
-$primary: #12355b;
-$secondary: #6c757d;
-$accent: #b5843a;
-$dark: #1b1f24;
-$bg: #fff;
-$surface: #f2f5f8;
-$text: #1c2430;
-$muted: #4a5563;
+$main-theme: map-get($themes, "main");
+
+$primary: map-get($main-theme, "primary");
+$secondary: map-get($main-theme, "secondary");
+$accent: map-get($main-theme, "accent");
+$dark: map-get($main-theme, "dark");
+$bg: map-get($main-theme, "bg");
+$surface: map-get($main-theme, "surface");
+$text: map-get($main-theme, "text");
+$muted: map-get($main-theme, "muted");
+
+// Tell Bootstrap to use your page background and text colours
+$body-bg: $bg;
+$body-color: $text;
 
 // Typography
 $font-family-sans-serif:
